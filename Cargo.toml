@@ -1,0 +1,21 @@
+[package]
+name = "virshstat"
+version = "0.1.0"
+authors = ["wabuntu <to.wabuntu@proton.me>"]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+homepage = "https://github.com/wabuntu"
+repository = "https://github.com/wabuntu/virshstat"
+description = """
+Collects per-VM resource stats from virsh over SSH and prints them as
+a table, highlighting the top CPU/IO/network consumer. Mainly for
+OpenStack compute node admins.
+"""
+categories = ["command-line-utilities"]
+keywords = ["openstack", "virsh", "libvirt", "ssh", "cli"]
+exclude = ["binaries/*", "target/*"]
+
+[dependencies]
+ssh2 = "0.9.4"
+prettytable-rs = "^0.10"
+clap = { version = "4.3.4", features = ["derive"] }
